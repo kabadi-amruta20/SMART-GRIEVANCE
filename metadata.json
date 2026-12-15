@@ -1,0 +1,6 @@
+{
+  "name": "Smart Grievance",
+  "description": "Online Complaint Management System for submitting, tracking, and resolving public service grievances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
